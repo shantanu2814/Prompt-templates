@@ -1,0 +1,10 @@
+Summarize the following document in no more than {{ max_words }} words.
+
+{% if bullet_points %}
+Provide the key takeaways as bullet points.
+{% endif %}
+
+Document:
+"""
+{{ document_text }}
+"""
